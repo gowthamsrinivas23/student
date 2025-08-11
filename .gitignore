@@ -1,0 +1,6 @@
+node_modulres/
+build/
+target/
+.env
+.DS-Store
+.Thumbs.db
